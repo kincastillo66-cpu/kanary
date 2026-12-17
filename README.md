@@ -4,7 +4,7 @@
 
 Disfruta de pagos P2P instantáneos, cobros con QR dinámico en el Modo Punto de Venta (POS) y máxima privacidad, sin bancos ni intermediarios. Descarga la app oficial de Kanary aquí y pronto en Play Store. 🤎
 
-Pronto contará con más redes y se añadirá la moneda **XMR** **(Monero)** para transacciones y swaps privados
+Pronto contará con más redes y se añadirá la moneda XMR **(Monero)** para transacciones y swaps privados
 ---
 
 ### ⬇️ Descarga Oficial
